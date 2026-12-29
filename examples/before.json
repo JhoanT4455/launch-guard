@@ -1,0 +1,7 @@
+{
+  "tests": [
+    { "name": "Size buttons", "page": "product", "element": "size selector", "audience": "phone", "start": "2027-01-11", "end": "2027-02-07" },
+    { "name": "Size guide", "page": "product", "element": "size selector", "audience": "all", "start": "2027-01-25", "end": "2027-02-14" },
+    { "name": "Delivery date", "page": "product", "element": "delivery text", "audience": "all", "start": "2027-02-08", "end": "2027-02-28" }
+  ]
+}

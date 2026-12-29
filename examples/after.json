@@ -1,0 +1,4 @@
+{
+  "a": { "visitors": 6120, "add_to_cart": 490, "checkouts": 232, "js_errors": 14, "lcp_ms": 2150 },
+  "b": { "visitors": 6075, "add_to_cart": 371, "checkouts": 201, "js_errors": 71, "lcp_ms": 2240 }
+}
